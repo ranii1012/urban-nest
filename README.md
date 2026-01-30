@@ -1,10 +1,6 @@
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
-
-## Live Demo
-
-live at https://ranii1012.github.io/urban-nest/
  
 ## Available Scripts
 
